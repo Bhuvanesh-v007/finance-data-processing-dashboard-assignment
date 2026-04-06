@@ -1,53 +1,35 @@
-# Finance Data Processing Dashboard API
+# 💰 Finance Data Processing Dashboard API
 
-A backend assignment project built with Django and Django REST Framework.
+A robust backend API built using **Django** and **Django REST Framework** to manage and analyze personal financial data. This project provides secure authentication, full CRUD operations, and insightful financial summaries.
 
-## Features
-- User registration and login
-- JWT authentication
-- Create, view, update, and delete financial records
-- Filter, search, and ordering for records
-- Financial summary endpoint (income, expense, balance)
-- Swagger API documentation
+---
 
-## Tech Stack
-- Python
-- Django
-- Django REST Framework
-- SQLite
-- drf-yasg (Swagger)
+## 🚀 Features
 
-## Project Setup
+- 🔐 User Registration & Authentication (JWT-based)
+- 📊 CRUD operations for financial records
+- 🔎 Advanced filtering, searching, and ordering
+- 📈 Financial summary (Income, Expense, Balance)
+- 📄 Interactive API documentation (Swagger)
+- 🔒 User-specific data access (multi-user isolation)
 
-1. Clone the repository
-2. Create virtual environment
-3. Install dependencies
+---
 
-pip install -r requirements.txt
+## 🛠️ Tech Stack
 
-4. Run migrations
+- **Python**
+- **Django**
+- **Django REST Framework**
+- **SQLite**
+- **drf-yasg (Swagger UI)**
 
-python manage.py migrate
+---
 
-5. Start development server
+## ⚙️ Project Setup
 
-python manage.py runserver
+Follow these steps to run the project locally:
 
-## API Endpoints
-
-### Auth
-- /api/register/
-- /api/token/
-- /api/token/refresh/
-
-### Records
-- /records/
-- /records/<id>/
-- /records/summary/
-
-### API Docs
-- /swagger/
-
-## Notes
-- Users can only access their own financial records.
-- Authentication required for records endpoints.
+### 1. Clone the Repository
+```bash
+git clone <your-repo-url>
+cd <your-project-folder>
